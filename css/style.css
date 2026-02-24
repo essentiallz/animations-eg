@@ -1,0 +1,59 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.page1{
+    width: 100%;
+    height: 100vh;
+    background-color: teal;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-evenly;
+    overflow-x: hidden;
+}
+
+.page2{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.one{
+    width: 40%;
+    height: 30%;
+    background-color: red;
+}
+
+.two{
+    width: 40%;
+    height: 30%;
+    background-color: blue;
+}
+
+.page3{
+    width: 100%;
+    height: 100vh;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.three  {
+    width: 40%;
+    height: 30%;
+    background-color: aqua;
+}
+
+.four  {
+    width: 40%;
+    height: 30%;
+    background-color: orange;
+}
